@@ -42,7 +42,7 @@ body{
 
 .primeiraSelecao select, .segundaSelecao select, .primeiraSelecao input, .segundaSelecao p{
     padding: 5px 10px;
-    font-size: 13px;
+    font-size: 17px;
     width: 40%;
     background-color: rgba(0, 0, 0, 0.255);
     color: white;
@@ -51,6 +51,12 @@ body{
 
 .primeiraSelecao select, .segundaSelecao select, .primeiraSelecao input{
     cursor: pointer;
+}
+
+/* display operação */
+
+.display{
+    font-size: 20px;
 }
 
 /* opções do select */
@@ -75,6 +81,7 @@ input::-webkit-inner-spin-button {
     font-size: 16px;
     border-radius: 10px;
     cursor: pointer;
+    color: black;
 }
 
 .caixaSecundaria button:hover{
@@ -84,7 +91,8 @@ input::-webkit-inner-spin-button {
 /* titulo */
 
 .caixaSecundaria h1{
-    text-decoration: underline
+    text-decoration: underline;
+    font-size: 30px;
 }
 
 @media(width < 500px){
