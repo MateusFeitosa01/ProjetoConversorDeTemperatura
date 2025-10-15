@@ -11,7 +11,7 @@ O site também exibe a **fórmula usada em cada conversão**, tornando o aprendi
 ---
 
 ## 🚀 Deploy
-🔗 **Acesse o projeto online:** [Clique aqui para ver o deploy na Vercel](#)  
+🔗 **Acesse o projeto online:** [Clique aqui para ver o deploy na Vercel](https://projeto-conversor-de-temperatura.vercel.app/)  
 
 ---
 
@@ -73,5 +73,5 @@ O projeto é totalmente responsivo, adaptando-se automaticamente para telas meno
 
 👨‍💻 Desenvolvido por
 Mateus Moreira Y Moreira Feitosa
-💼 LinkedIn
+💼 🔗[LinkedIn](https://www.linkedin.com/in/mateusmoreiraymoreirafeitosa/)
 📧 moreiramateusjp@gmail.com
