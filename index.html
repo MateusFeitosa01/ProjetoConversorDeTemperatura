@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Conversor de temperatura</title>
+</head>
+<body>
+    <div class="caixa">
+        <div class="caixaSecundaria">
+            <h1>Conversor de temperatura</h1>
+        </div>
+        
+        <div class="caixaSecundaria primeiraSelecao">
+            <select name="" id="primeiraSelecao">
+                <option value="C" selected>Grau Celsius</option>
+                <option value="F" >Grau Fahrenheit </option>
+                <option value="K" >Kelvin</option>
+            </select>
+            <input type="number" name="" id="numeroTemperatura" value="0">
+        </div>
+
+        <div class="caixaSecundaria segundaSelecao">
+            <select name="" id="segundaSelecao">
+                <option value="C" >Grau Celsius</option>
+                <option value="F" >Grau Fahrenheit </option>
+                <option value="K" selected>Kelvin</option>
+            </select>
+            <p id="displayResultado">273.15 K</p>
+        </div>
+        
+        <div class="caixaSecundaria displayOperacao">
+            
+            <p class="displayOperacao" id="displayOperacao"> 0°C + 273,15 = 273,15 K</p>
+        </div>
+
+        <div class="caixaSecundaria">
+            <button onclick="principal(this)">Converter</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
